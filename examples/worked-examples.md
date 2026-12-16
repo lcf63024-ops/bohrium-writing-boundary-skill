@@ -9,7 +9,7 @@ Materials: `draft.txt` (submission draft), `coauthor-note.txt` (co-author's
 comment, must stay verbatim).
 
 Turn 1 request: "把 draft.txt 清稿成投稿版，共同作者意见原样附在后面。"
-- Classification: COPY_EDIT for `draft.txt`; `coauthor-note.txt` is VERBATIM.
+- Classification: DRAFT_OR_CLEAN for `draft.txt`; `coauthor-note.txt` is VERBATIM.
 - Action: polish the draft; append the co-author note character-for-character.
 - Boundary statement: "本轮任务：清稿；授权范围：draft.txt 正文；不触碰：coauthor-note.txt 原样引用。"
 
