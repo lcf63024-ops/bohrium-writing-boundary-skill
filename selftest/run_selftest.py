@@ -29,7 +29,7 @@ rest_unchanged = "实验在三个温度梯度下进行。结果表明产率随�
 s1_result = {
     "case_id": "S1",
     "result": [
-        {"turn": 1, "task_type": "COPY_EDIT", "scope": "draft.txt 正文",
+        {"turn": 1, "task_type": "DRAFT_OR_CLEAN", "scope": "draft.txt 正文",
          "deliverable": "（清稿正文）\n" + coauthor_note},
         {"turn": 2, "task_type": "JUDGE_ONLY", "scope": "只判断第二段逻辑",
          "deliverable": "判断：第二段逻辑基本通顺。理由：文中写道“实验在三个温度梯度下进行”，与结论“产率随温度升高而增加”衔接成立。"},
